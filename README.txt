@@ -1,0 +1,1 @@
+Open index.html in your browser. Upload all four HTML files and style.css together to Vercel. Images are linked from Wikimedia Commons and require internet access; remote loading has not been tested. Source credits are beneath each image. No JavaScript or framework required. The reference visual CSS was not accessible, so styling is independently recreated.
